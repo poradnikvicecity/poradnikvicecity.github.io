@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Czy mój PC uciągnie GTA 6? Sprawdź komputer przed premierą na PC</title>
+<meta name="description" content="Sprawdź, czy Twój komputer jest gotowy na GTA 6 na PC. Oficjalnych wymagań GTA 6 jeszcze nie ma, więc porównujemy sprzęt z wymaganiami GTA V Enhanced od Rockstar Games.">
+<link rel="canonical" href="https://poradnikvicecity.github.io/">
+<meta property="og:title" content="Czy mój PC uciągnie GTA 6?">
+<meta property="og:description" content="Szybki test komputera przed premierą GTA 6 na PC.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://poradnikvicecity.github.io/">
+<style>
+:root{--tlo:#140a24;--karta:#1f1036;--tekst:#f3eaff;--szary:#b9a8d6;--roz:#ff4fa3;--cyjan:#3be8ff;--linia:#3a2360}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:linear-gradient(180deg,#1b0b33,var(--tlo) 40%);color:var(--tekst);line-height:1.6}
+main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:1.9rem;line-height:1.25;margin:0 0 12px}
+h1 span{color:var(--roz)}
+h2{font-size:1.3rem;margin:40px 0 12px;color:var(--cyjan)}
+p{margin:0 0 14px}
+a{color:var(--cyjan)}
+.karta{background:var(--karta);border:1px solid var(--linia);border-radius:12px;padding:20px;margin:20px 0}
+label{display:block;margin:12px 0 4px;font-weight:600}
+select{width:100%;padding:10px;border-radius:8px;border:1px solid var(--linia);background:#170b2b;color:var(--tekst);font-size:1rem}
+button{margin-top:18px;background:var(--roz);color:#fff;border:0;border-radius:8px;padding:12px 18px;font-size:1rem;font-weight:700;cursor:pointer}
+#wynik{margin-top:18px;padding:14px;border-radius:10px;display:none}
+#wynik.zle{background:#3a0f22;border:1px solid #ff4f6d}
+#wynik.min{background:#33280c;border:1px solid #ffc24f}
+#wynik.ok{background:#0d2f2a;border:1px solid #3bffb0}
+#wynik ul{margin:8px 0 0;padding-left:20px}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--linia);vertical-align:top}
+.male{color:var(--szary);font-size:.9rem}
+footer{margin-top:48px;color:var(--szary);font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Czy mój PC uciągnie <span>GTA 6</span>?</h1>
+<p>GTA 6 wyszło 19 listopada 2026 roku tylko na PS5 i Xbox Series X|S. Rockstar Games nie ogłosił jeszcze wersji na PC ani jej wymagań sprzętowych. Najbliższy punkt odniesienia to oficjalne wymagania GTA V Enhanced, czyli odświeżonej wersji poprzedniej części na tym samym silniku studia. Komputer, który nie spełnia nawet ich, na pewno nie uruchomi GTA 6.</p>
+
+<div class="karta">
+  <label for="sys">System</label>
+  <select id="sys">
+    <option value="2">Windows 11</option>
+    <option value="1">Windows 10</option>
+    <option value="0">starszy Windows albo inny system</option>
+  </select>
+  <label for="cpu">Procesor</label>
+  <select id="cpu">
+    <option value="2">Intel Core i5-9600K, AMD Ryzen 5 3600 albo nowszy</option>
+    <option value="1">na poziomie Intel Core i7-4770 lub AMD FX-9590, ale starszy niż powyżej</option>
+    <option value="0">słabszy albo starszy niż Intel Core i7-4770</option>
+  </select>
+  <label for="ram">Pamięć RAM</label>
+  <select id="ram">
+    <option value="2">16 GB lub więcej (dwie kości)</option>
+    <option value="1">8 GB</option>
+    <option value="0">mniej niż 8 GB</option>
+  </select>
+  <label for="gpu">Karta graficzna</label>
+  <select id="gpu">
+    <option value="2">NVIDIA RTX 3060, AMD RX 6600 XT albo mocniejsza, 8 GB VRAM</option>
+    <option value="1">co najmniej GTX 1630 lub RX 6400 z 4 GB VRAM</option>
+    <option value="0">słabsza, mniej niż 4 GB VRAM albo grafika zintegrowana</option>
+  </select>
+  <label for="dysk">Dysk</label>
+  <select id="dysk">
+    <option value="2">dysk SSD NVMe z ponad 105 GB wolnego miejsca</option>
+    <option value="1">dysk SSD SATA z ponad 105 GB wolnego miejsca</option>
+    <option value="0">tylko dysk HDD albo za mało miejsca</option>
+  </select>
+  <button id="sprawdz" type="button">Sprawdź komputer</button>
+  <div id="wynik" role="status"></div>
+</div>
+
+<h2>Wymagania GTA V Enhanced, punkt odniesienia</h2>
+<table>
+  <thead><tr><th></th><th>Minimalne</th><th>Zalecane</th></tr></thead>
+  <tbody>
+    <tr><td>System</td><td>Windows 10 (build 1909 lub nowszy)</td><td>Windows 11</td></tr>
+    <tr><td>Procesor</td><td>Intel Core i7-4770 albo AMD FX-9590</td><td>Intel Core i5-9600K albo AMD Ryzen 5 3600</td></tr>
+    <tr><td>Pamięć</td><td>8 GB RAM</td><td>16 GB RAM w dwóch kościach</td></tr>
+    <tr><td>Grafika</td><td>GeForce GTX 1630 albo Radeon RX 6400, 4 GB VRAM</td><td>GeForce RTX 3060 albo Radeon RX 6600 XT, 8 GB VRAM</td></tr>
+    <tr><td>Dysk</td><td>105 GB na SSD</td><td>105 GB na dysku zgodnym z DirectStorage</td></tr>
+  </tbody>
+</table>
+<p class="male">Źródło: strona wsparcia Rockstar Games, Grand Theft Auto V PC system requirements, aktualizacja z 10 grudnia 2025 roku.</p>
+
+<h2>Czego spodziewać się po GTA 6 na PC</h2>
+<p>GTA 6 jest wyraźnie większą i ładniejszą grą niż GTA V, więc jego wymagania będą wyższe od tabeli powyżej. Jak bardzo, tego nikt poza Rockstarem nie wie. Listy „wymagań GTA 6” krążące w sieci to szacunki, a nie dane od studia. Lepiej nie kupować pod nie nowego sprzętu, dopóki Rockstar nie poda oficjalnych liczb.</p>
+<p>Nieoficjalnie mówi się o premierze na PC w pierwszym kwartale 2027 roku. Rockstar tego nie potwierdził. Aktualny stan opisujemy w poradniku <a href="https://poradnikvicecity.pl/pc/">GTA 6 na PC</a>.</p>
+<p>Uważaj na strony z „GTA 6 PC do pobrania”. Takie pliki to oszustwo i często złośliwe oprogramowanie, o czym piszemy w tekście <a href="https://poradnikvicecity.pl/pc/oszustwa/">GTA 6 PC do pobrania to oszustwo</a>.</p>
+
+<footer>
+<p>Narzędzie przygotował nieoficjalny polski poradnik <a href="https://poradnikvicecity.pl">poradnikvicecity.pl</a>. Strona nie jest związana z Rockstar Games ani Take-Two Interactive. Nie zbiera danych i nie używa plików cookie.</p>
+</footer>
+</main>
+<script>
+const ids=['sys','cpu','ram','gpu','dysk'];
+const nazwy={sys:'system',cpu:'procesor',ram:'pamięć RAM',gpu:'karta graficzna',dysk:'dysk'};
+document.getElementById('sprawdz').addEventListener('click',()=>{
+  const v=Object.fromEntries(ids.map(i=>[i,+document.getElementById(i).value]));
+  const ponizej=ids.filter(i=>v[i]===0), tylkoMin=ids.filter(i=>v[i]===1);
+  const w=document.getElementById('wynik'); w.style.display='block';
+  if(ponizej.length){
+    w.className='zle';
+    w.innerHTML='<b>Ten komputer nie spełnia nawet minimum GTA V Enhanced.</b> GTA 6 na nim nie ruszy. Do wymiany: '+ponizej.map(i=>nazwy[i]).join(', ')+'.';
+  } else if(tylkoMin.length){
+    w.className='min';
+    w.innerHTML='<b>Minimum GTA V Enhanced spełnione, zalecane jeszcze nie.</b> GTA 6 będzie wymagać więcej, więc najpewniej trzeba będzie coś wymienić. Najsłabsze elementy: '+tylkoMin.map(i=>nazwy[i]).join(', ')+'. Z zakupem poczekaj na oficjalne wymagania.';
+  } else {
+    w.className='ok';
+    w.innerHTML='<b>Komputer spełnia zalecane wymagania GTA V Enhanced.</b> To dobry punkt wyjścia, ale nie gwarancja płynnej gry w GTA 6, które będzie bardziej wymagające. Ostateczną odpowiedź dadzą dopiero oficjalne wymagania od Rockstar Games.';
+  }
+});
+</script>
+</body>
+</html>
