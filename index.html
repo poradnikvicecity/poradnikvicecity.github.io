@@ -106,7 +106,7 @@ document.getElementById('sprawdz').addEventListener('click',()=>{
   const w=document.getElementById('wynik'); w.style.display='block';
   if(ponizej.length){
     w.className='zle';
-    w.innerHTML='<b>Ten komputer nie spełnia nawet minimum GTA V Enhanced.</b> GTA 6 na nim nie ruszy. Do wymiany: '+ponizej.map(i=>nazwy[i]).join(', ')+'.';
+    w.innerHTML='<b>Ten komputer nie spełnia nawet minimum GTA V Enhanced.</b> Przed GTA 6 prawdopodobnie będzie wymagał modernizacji. Do wymiany: '+ponizej.map(i=>nazwy[i]).join(', ')+'.';
   } else if(tylkoMin.length){
     w.className='min';
     w.innerHTML='<b>Minimum GTA V Enhanced spełnione, zalecane jeszcze nie.</b> GTA 6 będzie wymagać więcej, więc najpewniej trzeba będzie coś wymienić. Najsłabsze elementy: '+tylkoMin.map(i=>nazwy[i]).join(', ')+'. Z zakupem poczekaj na oficjalne wymagania.';
